@@ -8,7 +8,7 @@ Aplikácia slúži na generovanie životopisov.
 
 ## Vývojári:
 
-* Lenka Heldová (vedúca tímu) [+](https://github.com/lenkahe)
+* [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu)
 
 * Juraj Galbavý [+](https://github.com/galbavyj) 
 
