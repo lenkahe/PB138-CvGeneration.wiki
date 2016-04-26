@@ -10,14 +10,14 @@ Aplikácia slúži na generovanie životopisov.
 
 * [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu)
 
-* Juraj Galbavý [+](https://github.com/galbavyj) 
+* [Juraj Galbavý](https://github.com/galbavyj) 
 
-* Pavel Ježek [+](https://github.com/pajajezek)
+* [Pavel Ježek](https://github.com/pajajezek)
 
-* Marek Perichta [+](https://github.com/Medzikarp)
+* [Marek Perichta](https://github.com/Medzikarp)
 
 ### Vedúci projektu:
-* RNDr. Filip Nguyen [+](https://github.com/nguyenfilip)
+* [RNDr. Filip Nguyen](https://github.com/nguyenfilip)
 
 ### Vedenie predmetu PB138:
 * doc. RNDr. Tomáš Pitner, Ph.D. [+](https://github.com/tpitner)
