@@ -13,6 +13,12 @@ Aplikácia umožní následujúce:
 * Vygenerovať si životopis vo formáte PDF
 * Aplikácia bude obsahovať jednoduchý preklad tých častí CV, ktoré sú obecné (napríklad hlavička "Vzdelanie", "Education").
 
+K vygenerovaniu životopisu využite Latex. Konkrétne použite nejaký štýl, ktorý sa vám páči (môžete nájsť pomocou http://ctan.org/). Najprv konvertujte XML pomocí XSLT transformácie a následne spustite Latex k vygenerovaniu PDF.
+
+Ako servletový kontajner použite Jetty alebo Tomcat.
+
+Projekt musí byť jednotkovo testovaný.
+
 ## Vývojári:
 
 * [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu): Latex, security
