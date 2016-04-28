@@ -19,7 +19,7 @@ Aplikácia umožní následujúce:
 
 * [Juraj Galbavý](https://github.com/galbavyj): front end, XSLT transformácia
 
-* [Pavel Ježek](https://github.com/pajajezek: JUnit, XML 
+* [Pavel Ježek](https://github.com/pajajezek): JUnit, XML 
 
 * [Marek Perichta](https://github.com/Medzikarp): front end, REST
 
