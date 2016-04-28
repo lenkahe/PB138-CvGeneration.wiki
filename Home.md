@@ -1,6 +1,8 @@
 ### Webová aplikácia na generovanie životopisov 
 Tento projekt má za ciel vytvoriť webovú aplikáciu v programovacom jazyku Java, ktorá umožní vygenerovať životopis.
 
+[README](https://github.com/lenkahe/PB138-CvGeneration/blob/master/README.md)
+
 ## Oficiálne zadanie
 
 Aplikácia umožní následujúce:
