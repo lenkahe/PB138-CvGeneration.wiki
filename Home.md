@@ -2,9 +2,16 @@ Welcome to the PB138-CvGeneration wiki!
 
 
 ### Webová aplikácia na generovanie životopisov 
+Tento projekt má za ciel vytvoriť webovú aplikáciu v programovacom jazyku Java, ktorá umožní vygenerovať životopis.
 
-Aplikácia slúži na generovanie životopisov.
+## Funkčnosť
 
+Aplikácia umožní následujúce:
+
+* Vytvoriť si profil. Aplikácia bude umožňovať registráciu a následne autentizáciu užívateľa.
+* V tomto profilu vyplniť základné údaje obecne používané v životopisoch (prac. skúsenosti, vzdelanie, kontaktné informácie) a tie budú uložené v XML súboroch (alternatívne v XML databáze).
+* Vygenerovať si životopis vo formáte PDF
+* Aplikácia bude obsahovať jednoduchý preklad tých častí CV, ktoré sú obecné (napríklad hlavička "Vzdelanie", "Education").
 
 ## Vývojári:
 
