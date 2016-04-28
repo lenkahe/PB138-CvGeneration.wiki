@@ -15,16 +15,16 @@ Aplikácia umožní následujúce:
 
 ## Vývojári:
 
-* [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu)
-<Latex, security>
+* [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu) \n
+Latex, security
 
-* [Juraj Galbavý](https://github.com/galbavyj) 
+* [Juraj Galbavý](https://github.com/galbavyj) \n
 front end, XSLT transformácia
 
-* [Pavel Ježek](https://github.com/pajajezek)
+* [Pavel Ježek](https://github.com/pajajezek) \n
 JUnit, XML 
 
-* [Marek Perichta](https://github.com/Medzikarp)
+* [Marek Perichta](https://github.com/Medzikarp) \n
 front end, REST
 
 ### Vedúci projektu:
