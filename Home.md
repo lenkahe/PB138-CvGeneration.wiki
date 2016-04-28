@@ -1,6 +1,3 @@
-Welcome to the PB138-CvGeneration wiki!
-
-
 ### Webová aplikácia na generovanie životopisov 
 Tento projekt má za ciel vytvoriť webovú aplikáciu v programovacom jazyku Java, ktorá umožní vygenerovať životopis.
 
