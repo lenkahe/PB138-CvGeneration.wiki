@@ -19,11 +19,11 @@ Projekt musí byť jednotkovo testovaný.
 
 ## Vývojári:
 
-* [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu): Latex, security
+* [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu): backend
 
-* [Juraj Galbavý](https://github.com/galbavyj): front end, XSLT transformácia
+* [Juraj Galbavý](https://github.com/galbavyj): XML, XML schema
 
-* [Pavel Ježek](https://github.com/pajajezek): JUnit, XML 
+* [Pavel Ježek](https://github.com/pajajezek): JUnit, XSLT transformácia
 
 * [Marek Perichta](https://github.com/Medzikarp): front end, REST
 
