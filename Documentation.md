@@ -16,3 +16,10 @@ Our task in this project is to develop a web application, which generates person
 * AngularJS, jQuery - creating forms
 * eXist DB – storing XML files
 * sql DB - storing users login, passwords
+
+### How the application works?
+Whole process starts with filling the form on the user interface.</div>
+Then, obtained data are saved into the Java object. This Java object is parsed to xml document which is saved in XML database.
+When user choose to generate CV as the pdf file, xml file is transformed to the tex file and afterwards by Latex to the pdf.
+Once the pdf file is created, this tex file and all auxilliary files are deleted.
+If the whole process succeeds, the user is redirected back to the html page with his CV information.
