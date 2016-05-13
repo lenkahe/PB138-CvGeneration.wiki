@@ -15,3 +15,4 @@ Our task in this project is to develop a web application, which generates person
 * LaTeX – PDF generation
 * AngularJS, jQuery - creating forms
 * eXist DB – storing XML files
+* sql DB - storing users login, passwords
