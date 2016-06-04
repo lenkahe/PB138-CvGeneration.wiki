@@ -25,7 +25,7 @@ Projekt musí byť jednotkovo testovaný.
 
 * [Pavel Ježek](https://github.com/pajajezek): JUnit, XSLT transformácia
 
-* [Marek Perichta](https://github.com/Medzikarp): front end, REST
+* [Marek Perichta](https://github.com/Medzikarp): front end
 
 ### Vedúci projektu:
 * [RNDr. Filip Nguyen](https://github.com/nguyenfilip)
