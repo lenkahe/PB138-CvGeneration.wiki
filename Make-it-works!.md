@@ -7,9 +7,7 @@ Before trying to run our application, all of these tools have to be installed:
 * XML database eXist-db (http://exist-db.org/exist/apps/doc/quickstart.xml)
 
 ## How to start:
-*
-***
-*1)** Start the eXist-db according to manual, open Dashboard and create collection named "cv". The created collection have to set the permission to write for Others.
+### 1) Start the eXist-db according to manual, open Dashboard and create collection named "cv". The created collection have to set the permission to write for Others.
 
 **2) ** Download the ZIP file of our project and extract it. Or easily clone git directory.
 
@@ -23,4 +21,3 @@ Before trying to run our application, all of these tools have to be installed:
 
 That's it. It is just simple, isn't it?## 
 ***
-> 1. * 
