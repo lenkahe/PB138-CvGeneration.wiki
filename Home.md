@@ -1,4 +1,4 @@
-### Webová aplikácia na generovanie životopisov 
+### Web application for generating CVs
 Tento projekt má za ciel vytvoriť webovú aplikáciu v programovacom jazyku Java, ktorá umožní vygenerovať životopis.
 
 
@@ -17,7 +17,7 @@ Ako servletový kontajner použite Jetty alebo Tomcat.
 
 Projekt musí byť jednotkovo testovaný.
 
-## Vývojári:
+## Team:
 
 * [Lenka Heldová](https://github.com/lenkahe) (team leader): backend
 
