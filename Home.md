@@ -1,6 +1,4 @@
-### Web application for generating CVs
-Tento projekt má za ciel vytvoriť webovú aplikáciu v programovacom jazyku Java, ktorá umožní vygenerovať životopis.
-
+#Web application for generating CVs
 
 ## The official assignment
 
