@@ -2,7 +2,7 @@
 Tento projekt má za ciel vytvoriť webovú aplikáciu v programovacom jazyku Java, ktorá umožní vygenerovať životopis.
 
 
-## Oficiálne zadanie
+## The official assignment
 
 Aplikácia umožní následujúce:
 
@@ -19,18 +19,18 @@ Projekt musí byť jednotkovo testovaný.
 
 ## Vývojári:
 
-* [Lenka Heldová](https://github.com/lenkahe) (vedúca tímu): backend
+* [Lenka Heldová](https://github.com/lenkahe) (team leader): backend
 
 * [Juraj Galbavý](https://github.com/galbavyj): XML, XML schema
 
-* [Pavel Ježek](https://github.com/pajajezek): JUnit, XSLT transformácia
+* [Pavel Ježek](https://github.com/pajajezek): JUnit, XSLT Transformation
 
-* [Marek Perichta](https://github.com/Medzikarp): front end
+* [Marek Perichta](https://github.com/Medzikarp): frontend
 
-### Vedúci projektu:
+### Project leader:
 * [RNDr. Filip Nguyen](https://github.com/nguyenfilip)
 
-### Vedenie predmetu PB138:
+### Head teachers of PB138:
 * doc. RNDr. Tomáš Pitner, Ph.D. [+](https://github.com/tpitner)
 * Mgr. Luděk Bártek, Ph.D. [+](https://github.com/ludekbartek)
 * RNDr. Adam Rambousek [+](https://github.com/rambousek)
