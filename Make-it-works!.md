@@ -9,9 +9,9 @@ Before trying to run our application, all of these tools have to be installed:
 ## How to start
 **1)** Start the eXist-db according to manual, open Dashboard and create collection named "cv". The created collection have to set the permission to write for Others.
 
-**2) ** Download the ZIP file of our project and extract it. Or easily clone git directory.
+**2)**Download the ZIP file of our project and extract it. Or easily clone git directory.
 
-**3) ** Open the project in IDE. In class ```TexToPdfConverterImpl```
+**3)** Open the project in IDE. In class ```TexToPdfConverterImpl```
 
 <div><b>Step 1:</b> Unzip the downloaded zip file (cv-generator-master.zip) and you will get the folder cv-generator-master.</div>
 <div><b>Step 2:</b> Now open this project in NetBeans - open your NetBeans and follow: File-->Open project-->(find the project in your system - the project is located in /cv-generator-master/java/CV-Generator)-->click on Open project</div>
