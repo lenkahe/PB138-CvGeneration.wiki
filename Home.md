@@ -17,13 +17,13 @@
 
 ## Team:
 
-* [Lenka Heldová](https://github.com/lenkahe) (team leader): LateX, Sql db, eXist db
+* [Lenka Heldová](https://github.com/lenkahe) (team leader): LateX, Sql db, eXist db, wiki
 
-* [Juraj Galbavý](https://github.com/galbavyj): XML schema, JAXB
+* [Juraj Galbavý](https://github.com/galbavyj): XML schema, JAXB, wiki
 
 * [Pavel Ježek](https://github.com/pajajezek): JUnit, XSLT Transformation
 
-* [Marek Perichta](https://github.com/Medzikarp): JSTL, Angular, Bootstrap
+* [Marek Perichta](https://github.com/Medzikarp): JSTL, Angular, Bootstrap, wiki
 
 ### Project leader:
 * [RNDr. Filip Nguyen](https://github.com/nguyenfilip)
