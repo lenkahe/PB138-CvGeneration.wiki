@@ -20,13 +20,13 @@
 
 ## Team:
 
-* [Lenka Heldová](https://github.com/lenkahe) (team leader): LateX, Sql db, eXist db, wiki
+* [Lenka Heldová](https://github.com/lenkahe) (team leader): LateX, Sql db, eXist db, wiki [(report)](https://github.com/lenkahe/PB138-CvGeneration/blob/master/FinalReports/LenkaHeldova.pdf)
 
-* [Juraj Galbavý](https://github.com/galbavyj): XML schema, JAXB, wiki
+* [Juraj Galbavý](https://github.com/galbavyj): XML schema, JAXB, wiki [(report)](https://github.com/lenkahe/PB138-CvGeneration/blob/master/FinalReports/JurajGalbav%C3%BD.pdf)
 
-* [Pavel Ježek](https://github.com/pajajezek): JUnit, XSLT Transformation
+* [Pavel Ježek](https://github.com/pajajezek): JUnit, XSLT Transformation [(report)](https://github.com/lenkahe/PB138-CvGeneration/blob/master/FinalReports/PavelJezek.pdf)
 
-* [Marek Perichta](https://github.com/Medzikarp): JSTL, Angular, Bootstrap, wiki
+* [Marek Perichta](https://github.com/Medzikarp): JSTL, Angular, Bootstrap, wiki [(report)]()
 
 ### Project leader:
 * [RNDr. Filip Nguyen](https://github.com/nguyenfilip)
