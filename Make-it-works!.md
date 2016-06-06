@@ -16,4 +16,4 @@ Before trying to run our application, all of these tools have to be installed:
 
 **4)** Now you can run the application through plugin ```tomcat7:run-war```, or basicaly run Tomcat server with deployed war.
 
-**5)** It is done! Application is running on ``http://localhost:8081/cvGeneration``. Creating of CV is so intuitive.
+**5)** It is done! Open browser ``http://localhost:8081/cvGeneration/index`` to display login page. Creating of CV is so intuitive.
