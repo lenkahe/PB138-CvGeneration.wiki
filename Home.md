@@ -1,5 +1,8 @@
 #Web application for generating CVs
 
+
+**State: final**
+
 ## The official assignment from IS
 
 > Aplikácia umožní následujúce:
